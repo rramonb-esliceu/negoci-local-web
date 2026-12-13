@@ -34,7 +34,9 @@
 
     <main>
         <section class="portada" id="inicio">
-            <img class="imagen-portada" src="./img/central.jpg" alt="Terraza de Café Xorri con vistas al mar">
+            <video class="video-portada" autoplay muted loop playsinline poster="./img/central.jpg">
+                <source src="./img/hero3.mp4" type="video/mp4">
+            </video>
             <div class="texto-portada">
                 <h1>Bar Xorri</h1>
                 <div class="botones">
@@ -48,17 +50,17 @@
             <h2>Nuestra carta</h2>
             <div class="platos">
                 <article>
-                    <img src="./img/menu1.jpg" alt="Desayuno en Café Xorri">
+                    <img src="./img/cafe.jpg" alt="Desayuno en Café Xorri">
                     <h3><i class="fa-solid fa-mug-hot"></i> Desayunos</h3>
                     <p>Para empezar el día con la mejor compañía: el mar.</p>
                 </article>
                 <article>
-                    <img src="./img/menu2.jpg" alt="Hamburguesa de Café Xorri">
+                    <img src="./img/plato.jpg" alt="Hamburguesa de Café Xorri">
                     <h3><i class="fa-solid fa-burger"></i> Hamburguesas y platos</h3>
                     <p>Para comer o cenar, entre 1 y 10 € por persona.</p>
                 </article>
                 <article>
-                    <img src="./img/menu3.jpg" alt="Cerveza en la terraza de Café Xorri">
+                    <img src="./img/cervezas.jpg" alt="Cerveza en la terraza de Café Xorri">
                     <h3><i class="fa-solid fa-beer-mug-empty"></i> Cervezas</h3>
                     <p>Bien frías, en nuestra terraza con vistas al mar.</p>
                 </article>
@@ -74,18 +76,20 @@
                 <div>
                     <i class="fa-solid fa-clock"></i>
                     <h3>Horario</h3>
-                    <!-- TODO: completar con el horario completo de la semana -->
-                    <p>Cerramos a las 23:30.</p>
+                    <p class="principal">9:00 - 23:30</p>
+                    <p>Cerramos los lunes</p>
                 </div>
                 <div>
                     <i class="fa-solid fa-bag-shopping"></i>
                     <h3>Servicio</h3>
-                    <p>En el local, para llevar o a domicilio.</p>
+                    <p class="principal">En el local</p>
+                    <p>Para llevar o a domicilio</p>
                 </div>
                 <div>
                     <i class="fa-solid fa-star"></i>
                     <h3>Opiniones y precio</h3>
-                    <p>4,1 en Google (1.800 opiniones). 1-10 € por persona.</p>
+                    <p class="principal">4,1 en Google</p>
+                    <p>1.800 opiniones · 1-10 € por persona</p>
                 </div>
             </div>
         </section>
@@ -118,9 +122,6 @@
 
                 <label for="hora">Hora</label>
                 <input type="time" id="hora" name="hora" required>
-
-                <label for="message">Mensaje (Opcional)</label>
-                <textarea id="message" name="message" rows="4" maxlength="200"></textarea>
 
                 <button id="submit" type="submit">Reservar <i class="fa-solid fa-calendar-check"></i></button>
             </form>

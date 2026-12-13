@@ -124,7 +124,7 @@ nav{
     z-index: 1;
 }
 
-.imagen-portada{
+.video-portada{
     position: absolute;
     inset: 0;
     width: 100%;
@@ -201,15 +201,43 @@ nav{
 
 .datos{
     display: flex;
-    gap: 30px;
+    margin-top: 30px;
 }
 
 .datos > div{
     flex: 1;
+    padding: 10px 30px;
+}
+
+.datos > div + div{
+    border-left: 2px solid rgba(255, 255, 255, 0.5);
 }
 
 .datos i{
-    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px auto;
+    border-radius: 50%;
+    background-color: var(--color-primario);
+    box-shadow: var(--sombra);
+    font-size: 1.8rem;
+}
+
+.datos h3{
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+}
+
+.datos p{
+    margin: 4px 0;
+}
+
+.datos .principal{
+    font-size: 1.6rem;
+    font-weight: 700;
 }
 
 .telefono{
@@ -298,6 +326,12 @@ footer p{
     }
     .platos, .datos{
         flex-direction: column;
+    }
+    .datos > div + div{
+        border-left: 0;
+        border-top: 2px solid rgba(255, 255, 255, 0.5);
+        margin-top: 15px;
+        padding-top: 25px;
     }
     footer{
         padding: 20px 5%;
