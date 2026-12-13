@@ -27,22 +27,21 @@
                 <li><a href="#carta">Carta</a></li>
                 <li><a href="#informacion">Información</a></li>
                 <li><a href="#donde-estamos">Dónde estamos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#reserva">Reserva</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section class="portada" id="inicio">
+            <img class="imagen-portada" src="./img/central.jpg" alt="Terraza de Café Xorri con vistas al mar">
             <div class="texto-portada">
                 <h1>Bar Xorri</h1>
-                <p>Desayunos, hamburguesas, cervezas y platos variados en un café-bar luminoso con terraza y vistas al mar, en Platja de Palma. Puedes comer en el local, para llevar o a domicilio.</p>
                 <div class="botones">
                     <a class="boton" href="carta.html">Ver carta</a>
-                    <a class="boton" href="#contacto">Contacto</a>
+                    <a class="boton" href="#reserva">Reserva</a>
                 </div>
             </div>
-            <img class="imagen-portada" src="./img/central.jpg" alt="Terraza de Café Xorri con vistas al mar">
         </section>
 
         <section class="seccion" id="carta">
@@ -65,7 +64,7 @@
                 </article>
             </div>
             <div class="botones centrado">
-                <a class="boton" href="https://cartadigital.barmanagerapp.com/site/index/show/CAFEDESXORRI" target="_blank" rel="noopener">Ver la carta completa</a>
+                <a class="boton" href="carta.html">Ver la carta completa</a>
             </div>
         </section>
 
@@ -102,8 +101,8 @@
             <iframe src="https://www.google.com/maps?q=39.5559631,2.6817265&amp;hl=es&amp;z=17&amp;output=embed" height="400" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Café Xorri"></iframe>
         </section>
 
-        <section class="seccion" id="contacto">
-            <h2>Contacta con nosotros</h2>
+        <section class="seccion" id="reserva">
+            <h2>Reserva tu mesa</h2>
             <form action="./index.html" method="get">
                 <label for="nom">Nombre</label>
                 <input type="text" id="nom" name="nom" required maxlength="20">
@@ -111,10 +110,19 @@
                 <label for="telf">Teléfono</label>
                 <input type="tel" id="telf" name="telf" required maxlength="9">
 
-                <label for="miss">Mensaje</label>
-                <textarea name="missatge" id="miss" rows="5"></textarea>
+                <label for="personas">Personas</label>
+                <input type="number" id="personas" name="personas" required min="1" max="20" value="2">
 
-                <button id="submit" type="submit">Enviar mensaje <i class="fa-solid fa-paper-plane"></i></button>
+                <label for="dia">Día</label>
+                <input type="date" id="dia" name="dia" required>
+
+                <label for="hora">Hora</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <label for="message">Mensaje (Opcional)</label>
+                <textarea id="message" name="message" rows="4" maxlength="200"></textarea>
+
+                <button id="submit" type="submit">Reservar <i class="fa-solid fa-calendar-check"></i></button>
             </form>
         </section>
     </main>

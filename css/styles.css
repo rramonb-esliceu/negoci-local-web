@@ -103,28 +103,48 @@ nav{
     border-bottom-color: var(--blanco);
 }
 
-/* Portada */
+/* Portada: imagen a pantalla completa (menos la cabecera) con el texto encima */
 .portada{
+    position: relative;
     display: flex;
     align-items: center;
-    gap: 40px;
+    justify-content: center;
+    text-align: center;
+    min-height: calc(100svh - 76px);
     padding: 50px 10%;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
-.texto-portada{
-    flex: 1;
+.portada::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
 }
 
 .imagen-portada{
-    flex: 1;
-    min-width: 0;
-    width: 50%;
-    border-radius: 10px;
-    box-shadow: var(--sombra);
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
 }
 
-.valoracion{
-    font-weight: 600;
+.texto-portada{
+    position: relative;
+    z-index: 2;
+}
+
+.texto-portada h1{
+    font-size: clamp(3rem, 9vw, 6rem);
+    margin: 0 0 25px 0;
+}
+
+.texto-portada .botones{
+    justify-content: center;
 }
 
 /* Botones */
@@ -270,11 +290,8 @@ footer p{
         gap: 15px;
     }
     .portada{
-        flex-direction: column;
+        min-height: calc(100svh - 140px);
         padding: 30px 5%;
-    }
-    .imagen-portada{
-        width: 100%;
     }
     .seccion{
         padding: 30px 5%;
