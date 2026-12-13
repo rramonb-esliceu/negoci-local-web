@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Treball flex">
+    <meta name="author" content="Rubén Ramón">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="https://kit.fontawesome.com/4041836a14.js" crossorigin="anonymous"></script>
+    <title>FlexBox</title>
+</head>
+<body class="rubik">
+    <header>
+        <nav class="tiktok-sans">
+            <div>
+                <img src="./img/logo.png" alt="" class="logo">
+                <div class="titol">
+                    <h2 class="titol">Es Liceu Sushi</h2>
+                    <p class="titol">Sushi artesà · Ingredients locals</p>
+                </div>
+            </div>
+            <div class="section2">
+                <p class="nav-btn"><i class="fa-solid fa-utensils"></i>Menú</p>
+                <p class="nav-btn"><i class="fa-solid fa-calendar"></i>Reserva</p>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="zona-central">
+            <div class="width-50">
+                <h1>Sushi fet com a casa</h1>
+                <p>Marisc seleccionat, arròs artesanal i ingredients de proximitat. Descobreix les nostres propostes i ofertes setmanals</p>
+                <div class="btns-central">
+                    <p>Veure menú</p>
+                    <p>Contacta</p>
+                </div>
+            </div>
+            <div class="width-50" id="img-central">
+                <img class="central" src="img/central.jpg" alt="">
+            </div>
+        </section>
+        <div class="zona-menu">
+            <div class="menu">
+                <p><i class="fa-solid fa-star fa-xl"></i></p>
+                <p>Maki de salmó i philadelphia de dins. 6 unitats + wasabi i gingebre</p>
+            </div>
+            <div class="menu">
+                <p><i class="fa-solid fa-leaf fa-xl"></i></p>
+                <p>Alternatives veganes i sense gluten: sushi vegetal i opcions amb arròs especial i acompanyaments frescos.</p>
+            </div>
+            <div class="menu">
+                <p><i class="fa-solid fa-bolt fa-xl"></i></p>
+                <p>Disfruta del nostre buffet i menja tot el sushi que vulguis</p>
+            </div>
+            <div class="menu">
+                <img src="./img/menu1.jpg" alt="">
+            </div>
+            <div class="menu">
+                <img src="./img/menu2.jpg" alt="">
+            </div>
+            <div class="menu">
+                <img src="./img/menu3.jpg" alt="">
+            </div>
+        </div>
+        <section class="zona-mapa">
+            <h2>On som</h2>
+            <p>C/Exemple, 12 - Palma de Mallorca</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3074.1584881633403!2d2.686760075441025!3d39.601112104877366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1297935d441c9571%3A0xa01dc49e4565742f!2sEs%20Liceu!5e0!3m2!1sca!2ses!4v1764160406306!5m2!1sca!2ses" height="450" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <section class="zona-form">
+            <h2>Contacta/Reserva</h2>
+            <form action="./index.html" method="get">
+                <p>
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required maxlength="20">
+                </p>
+                <p>
+                    <label for="telf">Telèfon</label>
+                    <input type="tel" id="telf" name="telf" required maxlength="9">
+                </p>
+                <p>
+                    <label for="miss">Missatge / Sol·licitud</label>
+                    <textarea name="missatge" id="miss" rows="5" cols="50"></textarea>
+                </p>
+                <button id="submit" type="submit">
+                    Envia la reserva
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;<a href="https://gitlab.cfgs.esliceu.net/daw-1er-2025-26/ruben-ramon/llenguatgedemarques/llenguatgemarques25/-/tree/main/flex?ref_type=heads">Rubén Ramón Barea</a> - Es Liceu - 2025</p>
+    </footer>
+</body>
+</html>

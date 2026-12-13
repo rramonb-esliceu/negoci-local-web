@@ -1,0 +1,277 @@
+:root {
+  --color-primario: #F23005;
+  --color-secundario: #FFBE73;
+  --blanco: #ffffff;
+  --negro: black;
+  --sombra: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.rubik {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.tiktok-sans {
+  font-family: "TikTok Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100;
+}
+
+body{
+    margin: 15vh 0 0 0 ;
+    padding: 0;
+    background-color: var(--color-secundario);
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 10%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--color-primario);
+    box-shadow: var(--sombra);
+    z-index: 1;
+}
+
+nav > div{
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+}
+
+.logo{
+    height: 15vh;
+    margin: 5px 10px 5px 0;
+    border-radius: 10px;
+}
+.titol{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+h2.titol, p.titol{
+    margin: 0;
+}
+
+.section2{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+i{
+    margin: 5px;
+}
+
+.nav-btn{
+    display: flex;
+    flex-direction: row;
+    padding: 10px 5%;
+    background-color: var(--color-secundario);
+    margin: auto 10px;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow: var(--sombra);
+
+    
+}
+
+.nav-btn:hover{
+    filter: brightness(70%);
+    padding: 12px 7%;
+}
+
+.zona-central{
+    display: flex;
+    flex-direction: row;
+}
+
+.width-50{
+    width: 50%;
+}
+
+#img-central{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btns-central{
+    display: flex;
+    flex-direction: row;
+}
+.btns-central>p:hover{
+    filter: brightness(70%);
+}
+.btns-central > p{
+    background-color: var(--color-primario);
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+}
+
+section{
+    margin: auto 10%;
+    display: flex;
+    align-items: center;
+}
+
+img.central {
+    height: 100%;
+    width: 100%;
+    margin: 10%;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+}
+img.central:hover {
+    filter: brightness(70%);
+
+}
+.zona-menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu{
+    display: flex;
+    width: 30%;
+    height: 15rem;
+    background-color: var(--color-primario);
+    border-radius: 10px;
+    margin: 1%;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: var(--sombra);
+}
+.menu:hover{
+    width: 31%;
+    height: 16rem;
+    filter: brightness(70%);
+
+}
+
+.menu > p{
+    display: flex;
+    padding: 5px;
+    font-size: large;
+    text-align: center;
+}
+.menu > img {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+
+}
+
+.zona-mapa{
+    flex-direction: column;
+    justify-content: space-around;
+    margin-bottom: 5%;
+}
+
+iframe{
+    width: 80%;
+}
+
+.zona-form{
+    flex-direction: column;
+}
+form{
+    width: 50%;
+}
+
+#nom, #telf{
+    height: 30px;
+}
+
+input, textarea{
+    width: 100% ;
+    border-radius: 5px;
+    border: 0;
+    background-color: var(--blanco);
+    color: black;
+}
+
+#submit{
+    background-color: var(--color-primario);
+    width: 100% ;
+    height: 32px;
+    border-radius: 5px;
+    border: 0;
+    font-size: large;
+    font-weight: 600;
+}
+#submit:hover{
+    filter: brightness(70%);
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: var(--negro);
+}
+
+@media (max-width: 768px) {
+    body{
+        margin-top: 30vh;
+    }
+    .logo{
+        width: 5vh;
+        height: 5vh;
+    }
+    .titol{
+        font-size: large;
+    }
+    .section2{
+        flex-direction: column;
+    }
+    .zona-central, .zona-menu{
+        flex-direction: column;
+    }
+    .zona-menu{
+        justify-content: center;
+    }
+    .width-50{
+        width: 90%;
+        margin: 10px;
+    }
+    .width-50>img{
+        width: 100%;
+    }
+
+    .menu{
+        width: 70%;
+        margin: 2% auto;
+    }
+
+    .menu:hover{
+        width: 70%;
+        height: 15rem;
+    }
+
+    .nav-btn:hover{
+        padding: 10px 5%;
+    }
+}
