@@ -240,6 +240,47 @@ nav{
     font-weight: 700;
 }
 
+/* Opiniones */
+.nota-global{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.opiniones{
+    display: flex;
+    margin-top: 30px;
+}
+
+.opinion{
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 30px;
+}
+
+.opinion + .opinion{
+    border-left: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.estrellas{
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.opinion p{
+    margin: 0 0 15px 0;
+    font-style: italic;
+}
+
+/* El autor siempre queda alineado abajo, aunque la reseña sea más larga */
+.opinion p:last-child{
+    margin: auto 0 0 0;
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* Dónde estamos */
 .telefono{
     font-weight: 600;
 }
@@ -249,6 +290,27 @@ iframe{
     border: 0;
     border-radius: 10px;
     box-shadow: var(--sombra);
+}
+
+/* Galería */
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeria img{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s;
+}
+
+.galeria img:hover{
+    transform: scale(1.03);
 }
 
 /* Formulario */
@@ -326,6 +388,19 @@ footer p{
     }
     .platos, .datos{
         flex-direction: column;
+    }
+    .galeria{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .opiniones{
+        flex-direction: column;
+    }
+    .opinion + .opinion{
+        border-left: 0;
+        border-top: 2px solid rgba(255, 255, 255, 0.5);
+        margin-top: 15px;
+        padding-top: 25px;
     }
     .datos > div + div{
         border-left: 0;
