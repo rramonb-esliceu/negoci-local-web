@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ca">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Café Xorri: esmorzars, hamburgueses, cerveses i plats variats en un cafè-bar lluminós amb terrassa i vistes al mar a Platja de Palma.">
+    <meta name="description" content="Café Xorri: desayunos, hamburguesas, cervezas y platos variados en un café-bar luminoso con terraza y vistas al mar en Platja de Palma.">
     <meta name="author" content="Rubén Ramón">
     <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,88 +14,114 @@
     <title>Café Xorri</title>
 </head>
 <body class="rubik">
-    <header>
-        <nav class="tiktok-sans">
-            <div>
-                <img src="./img/logo.png" alt="Logo de Café Xorri" class="logo">
-                <div class="titol">
-                    <h2 class="titol">Café Xorri</h2>
-                    <p class="titol">Café-bar · Terraza con vistas al mar</p>
-                </div>
-            </div>
-            <div class="section2">
-                <p class="nav-btn"><i class="fa-solid fa-utensils"></i>Menú</p>
-                <p class="nav-btn"><i class="fa-solid fa-envelope"></i>Contacte</p>
-            </div>
+    <header class="tiktok-sans">
+        <nav>
+            <a class="marca" href="#inicio">
+                <img src="./img/logo.jpg" alt="Logo de Café Xorri" class="logo">
+                <span>
+                    <strong>Café Xorri</strong>
+                    <small>Café-bar · Terraza con vistas al mar</small>
+                </span>
+            </a>
+            <ul class="enlaces">
+                <li><a href="#carta">Carta</a></li>
+                <li><a href="#informacion">Información</a></li>
+                <li><a href="#donde-estamos">Dónde estamos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
         </nav>
     </header>
+
     <main>
-        <section class="zona-central">
-            <div class="width-50">
+        <section class="portada" id="inicio">
+            <div class="texto-portada">
                 <h1>Bar Xorri</h1>
-                <p>Comidas, hamburguesas, cervezas y platos variados en un café-bar luminoso con terraza y vistes al mar, en Platja de Palma. Puedes comer en el local, para llevar o a domicilio.</p>
-                <div class="btns-central">
-                    <p>Ver menú</p>
-                    <p>Contactar</p>
+                <p>Desayunos, hamburguesas, cervezas y platos variados en un café-bar luminoso con terraza y vistas al mar, en Platja de Palma. Puedes comer en el local, para llevar o a domicilio.</p>
+                <div class="botones">
+                    <a class="boton" href="carta.html">Ver carta</a>
+                    <a class="boton" href="#contacto">Contacto</a>
                 </div>
             </div>
-            <div class="width-50" id="img-central">
-                <img class="central" src="img/central.jpg" alt="Terrassa de Café Xorri amb vistes al mar">
+            <img class="imagen-portada" src="./img/central.jpg" alt="Terraza de Café Xorri con vistas al mar">
+        </section>
+
+        <section class="seccion" id="carta">
+            <h2>Nuestra carta</h2>
+            <div class="platos">
+                <article>
+                    <img src="./img/menu1.jpg" alt="Desayuno en Café Xorri">
+                    <h3><i class="fa-solid fa-mug-hot"></i> Desayunos</h3>
+                    <p>Para empezar el día con la mejor compañía: el mar.</p>
+                </article>
+                <article>
+                    <img src="./img/menu2.jpg" alt="Hamburguesa de Café Xorri">
+                    <h3><i class="fa-solid fa-burger"></i> Hamburguesas y platos</h3>
+                    <p>Para comer o cenar, entre 1 y 10 € por persona.</p>
+                </article>
+                <article>
+                    <img src="./img/menu3.jpg" alt="Cerveza en la terraza de Café Xorri">
+                    <h3><i class="fa-solid fa-beer-mug-empty"></i> Cervezas</h3>
+                    <p>Bien frías, en nuestra terraza con vistas al mar.</p>
+                </article>
+            </div>
+            <div class="botones centrado">
+                <a class="boton" href="https://cartadigital.barmanagerapp.com/site/index/show/CAFEDESXORRI" target="_blank" rel="noopener">Ver la carta completa</a>
             </div>
         </section>
-        <div class="zona-menu">
-            <div class="menu">
-                <p><i class="fa-solid fa-mug-hot fa-xl"></i></p>
-                <p>.</p>
+
+        <section class="seccion" id="informacion">
+            <h2>Información</h2>
+            <div class="datos">
+                <div>
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>Horario</h3>
+                    <!-- TODO: completar con el horario completo de la semana -->
+                    <p>Cerramos a las 23:30.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <h3>Servicio</h3>
+                    <p>En el local, para llevar o a domicilio.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-star"></i>
+                    <h3>Opiniones y precio</h3>
+                    <p>4,1 en Google (1.800 opiniones). 1-10 € por persona.</p>
+                </div>
             </div>
-            <div class="menu">
-                <p><i class="fa-solid fa-burger fa-xl"></i></p>
-                <p>.</p>
-            </div>
-            <div class="menu">
-                <p><i class="fa-solid fa-beer-mug-empty fa-xl"></i></p>
-                <p>.</p>
-            </div>
-            <div class="menu">
-                <img src="./img/menu1.jpg" alt="Esmorzar a Café Xorri">
-            </div>
-            <div class="menu">
-                <img src="./img/menu2.jpg" alt="Hamburguesa de Café Xorri">
-            </div>
-            <div class="menu">
-                <img src="./img/menu3.jpg" alt="Cervesa a la terrassa de Café Xorri">
-            </div>
-        </div>
-        <section class="zona-mapa">
-            <h2>Donde estamos</h2>
-            <p>Carrer del Vicari Joaquim Fuster, 241 - Platja de Palma, 07007 Palma</p>
-            <p><i class="fa-solid fa-phone"></i>971 24 71 08</p>
-            <iframe src="https://www.google.com/maps?q=39.5559631,2.6817265&amp;hl=ca&amp;z=17&amp;output=embed" height="450" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Café Xorri"></iframe>
         </section>
-        <section class="zona-form">
+
+        <section class="seccion" id="donde-estamos">
+            <h2>Dónde estamos</h2>
+            <p>Carrer del Vicari Joaquim Fuster, 241 · Platja de Palma, 07007 Palma</p>
+            <p><i class="fa-solid fa-phone"></i> <a class="telefono" href="tel:+34971247108">971 24 71 08</a></p>
+            <div class="botones centrado">
+                <a class="boton" href="https://www.google.com/maps/place/Caf%C3%A9+Xorri/@39.5559672,2.6791516,17z/data=!3m1!4b1!4m6!3m5!1s0x129793eba8bedef5:0x56597319db75fd21!8m2!3d39.5559631!4d2.6817265" target="_blank" rel="noopener">Cómo llegar</a>
+                <a class="boton" href="tel:+34971247108">Llamar</a>
+            </div>
+            <iframe src="https://www.google.com/maps?q=39.5559631,2.6817265&amp;hl=es&amp;z=17&amp;output=embed" height="400" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Café Xorri"></iframe>
+        </section>
+
+        <section class="seccion" id="contacto">
             <h2>Contacta con nosotros</h2>
             <form action="./index.html" method="get">
-                <p>
-                    <label for="nom">Nombre:</label>
-                    <input type="text" id="nom" name="nom" required maxlength="20">
-                </p>
-                <p>
-                    <label for="telf">Teléfono:</label>
-                    <input type="tel" id="telf" name="telf" required maxlength="9">
-                </p>
-                <p>
-                    <label for="miss">Mensaje:</label>
-                    <textarea name="missatge" id="miss" rows="5" cols="50"></textarea>
-                </p>
-                <button id="submit" type="submit">
-                    Envia el mensaje
-                    <i class="fa-solid fa-paper-plane"></i>
-                </button>
+                <label for="nom">Nombre</label>
+                <input type="text" id="nom" name="nom" required maxlength="20">
+
+                <label for="telf">Teléfono</label>
+                <input type="tel" id="telf" name="telf" required maxlength="9">
+
+                <label for="miss">Mensaje</label>
+                <textarea name="missatge" id="miss" rows="5"></textarea>
+
+                <button id="submit" type="submit">Enviar mensaje <i class="fa-solid fa-paper-plane"></i></button>
             </form>
         </section>
     </main>
+
     <footer>
-        <p>&copy;<a href="https://github.com/rramonb-esliceu/negoci-local-web">Rubén Ramón Barea</a> - Es Liceu - 2026</p>
+        <p><strong>Café Xorri</strong> · Carrer del Vicari Joaquim Fuster, 241 · Platja de Palma, Palma · <a href="tel:+34971247108">971 24 71 08</a></p>
+        <p>&copy; <a href="https://github.com/rramonb-esliceu/negoci-local-web">Rubén Ramón Barea</a> - Es Liceu - 2026</p>
     </footer>
 </body>
 </html>
