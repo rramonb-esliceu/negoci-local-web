@@ -116,6 +116,10 @@ nav{
     overflow: hidden;
 }
 
+.portada.corta{
+    min-height: 40svh;
+}
+
 .portada::before{
     content: "";
     position: absolute;
@@ -238,6 +242,71 @@ nav{
 .datos .principal{
     font-size: 1.6rem;
     font-weight: 700;
+}
+
+/* Carta */
+.lista-carta{
+    list-style: none;
+    max-width: 700px;
+    margin: 20px auto 0 auto;
+    padding: 0;
+}
+
+.lista-carta li{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    font-size: 1.15rem;
+    text-align: left;
+}
+
+.lista-carta li span:last-child{
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Carta (carta.html): lista de platos con nombre, precio y descripción */
+.carta{
+    max-width: 700px;
+    margin: 20px auto 0 auto;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+}
+
+.carta li{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 20px;
+    padding: 12px 0;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.carta li:last-child{
+    border-bottom: 0;
+}
+
+.carta .nombre,
+.carta .precio{
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.carta .precio{
+    margin-left: auto;
+    text-align: right;
+}
+
+h3.grupo{
+    margin: 40px 0 0 0;
+    font-size: 1.4rem;
+}
+
+.carta .descripcion{
+    flex-basis: 100%;
 }
 
 /* Opiniones */
